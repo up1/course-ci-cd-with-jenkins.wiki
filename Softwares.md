@@ -18,4 +18,5 @@
 2. [Robotframework](http://robotframework.org/)
 3. [Google Chrome Driver](https://chromedriver.storage.googleapis.com/index.html?path=2.35/)
 4. [Selenium Grid](http://selenium-release.storage.googleapis.com/3.9/selenium-server-standalone-3.9.1.jar)
+5. [CURL for Windows](https://winampplugins.co.uk/curl/)
 
