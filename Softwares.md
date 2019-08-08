@@ -9,8 +9,8 @@
    * [For MacOS](https://download.sonatype.com/nexus/3/latest-mac.tgz)
    * [For Linux](https://download.sonatype.com/nexus/3/latest-unix.tar.gz)
 6. [Apache Tomcat](https://tomcat.apache.org/download-80.cgi)
-7. [SonarQube](https://binaries.sonarsource.com/Distribution/sonarqube/sonarqube-7.6.zip)
-8. [SonarQube Scanner](https://docs.sonarqube.org/display/SCAN/Analyzing+with+SonarQube+Scanner)
+7. [SonarQube](https://www.sonarqube.org/downloads/)
+8. [SonarQube Scanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/)
 
 ### Additional
 1. [Python](https://www.python.org/downloads/)
