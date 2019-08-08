@@ -13,7 +13,7 @@
 8. [SonarQube Scanner](https://docs.sonarqube.org/display/SCAN/Analyzing+with+SonarQube+Scanner)
 
 ### Additional
-1. [Python 2.7.14](https://www.python.org/downloads/)
+1. [Python](https://www.python.org/downloads/)
 2. [Robotframework](http://robotframework.org/)
 3. [Google Chrome Driver](https://chromedriver.storage.googleapis.com/index.html?path=2.35/)
 4. [Selenium Grid](http://selenium-release.storage.googleapis.com/3.9/selenium-server-standalone-3.9.1.jar)
