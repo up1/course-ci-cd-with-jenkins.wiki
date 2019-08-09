@@ -31,3 +31,7 @@ Run
 ```
 $java -jar selenium-server-standalone-4.0.0-alpha-2.jar -role node  -hub http://10.10.99.82:4444/grid/register/ -nodeConfig node.json
 ```
+
+## Robotframework
+* https://robotframework.org/
+* http://robotframework.org/SeleniumLibrary/SeleniumLibrary.html
