@@ -10,6 +10,7 @@
 * https://wiki.jenkins.io/display/JENKINS/Performance+Plugin
 * https://wiki.jenkins.io/display/JENKINS/Git+Parameter+Plugin
 * https://wiki.jenkins.io/display/JENKINS/Robot+Framework+Plugin
+* https://stackoverflow.com/questions/45547322/jenkins-pipeline-and-robot-framework-results
 
 ## Selenium
 * https://github.com/SeleniumHQ/selenium/wiki/Grid2
