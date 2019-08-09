@@ -1,0 +1,7 @@
+## SonarQube with Maven
+* https://docs.sonarqube.org/latest/analysis/scan/sonarscanner-for-maven/
+* https://docs.sonarqube.org/latest/analysis/analysis-parameters/
+
+## Jenkins Plugins
+* https://github.com/jenkinsci/job-fan-in-plugin
+* https://wiki.jenkins.io/display/JENKINS/Join+Plugin
