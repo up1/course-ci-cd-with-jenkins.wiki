@@ -10,6 +10,7 @@
 
 ## Selenium
 * https://github.com/SeleniumHQ/selenium/wiki/Grid2
+* https://www.seleniumeasy.com/selenium-tutorials/configure-selenium-grid-using-json-config-file
 
 File node.json
 ```
