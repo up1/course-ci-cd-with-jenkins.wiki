@@ -7,6 +7,9 @@
 * https://wiki.jenkins.io/display/JENKINS/Join+Plugin
 * https://wiki.jenkins.io/display/JENKINS/Publish+Over+SSH+Plugin
 * https://wiki.jenkins-ci.org/display/JENKINS/Deploy+Plugin
+* https://wiki.jenkins.io/display/JENKINS/Performance+Plugin
+* https://wiki.jenkins.io/display/JENKINS/Git+Parameter+Plugin
+* https://wiki.jenkins.io/display/JENKINS/Robot+Framework+Plugin
 
 ## Selenium
 * https://github.com/SeleniumHQ/selenium/wiki/Grid2
