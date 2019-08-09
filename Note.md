@@ -10,3 +10,17 @@
 
 ## Selenium
 * https://github.com/SeleniumHQ/selenium/wiki/Grid2
+
+File node.json
+```
+{
+  "capabilities":
+  [
+    {
+      "browserName": "chrome",
+      "maxInstances": 20,
+      "seleniumProtocol": "WebDriver"
+    }
+  ]
+}
+```
