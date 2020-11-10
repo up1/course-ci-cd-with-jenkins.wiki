@@ -9,7 +9,7 @@
    * [For MacOS](https://download.sonatype.com/nexus/3/latest-mac.tgz)
    * [For Linux](https://download.sonatype.com/nexus/3/latest-unix.tar.gz)
 6. [Apache Tomcat](https://tomcat.apache.org/download-80.cgi)
-7. [SonarQube](https://www.sonarqube.org/downloads/)
+7. [SonarQube :: Community version](https://www.sonarqube.org/downloads/)
 8. [SonarQube Scanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/)
 
 ### Additional
