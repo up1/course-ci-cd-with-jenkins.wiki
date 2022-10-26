@@ -14,6 +14,9 @@
 4. [Selenium Grid](http://selenium-release.storage.googleapis.com/3.9/selenium-server-standalone-3.9.1.jar)
 5. [CURL for Windows](https://winampplugins.co.uk/curl/)
 
+### Optional
+1. [Docker](https://www.docker.com/products/docker-desktop/)
+
 
 ### Installation Guide
 * [Git](https://github.com/up1/course-ci-cd-with-jenkins/blob/master/slide/Git-install.pdf)
